@@ -1,4 +1,2 @@
 streamlit
-numpy
-scikit-learn
-xgboost
+deep-translator
